@@ -1,0 +1,13 @@
+# GBM ΔStability pipeline configuration
+paths:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  results_dir: results
+
+genome:
+  build: hg38
+  annotation: GENCODE
+
+random_seed: 42
+primary_endpoint: continuous_stability  # or tail_classification
+cohort_filter: idh_wildtype  # idh_wildtype | all_gbm

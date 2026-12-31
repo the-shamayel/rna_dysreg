@@ -1,0 +1,17 @@
+name: rna_dysreg
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.11
+  - r-base=4.4
+  - bioconductor-deseq2
+  - bioconductor-eisar
+  - bedtools
+  - rna-fold  # ViennaRNA
+  - megadepth
+  - mmseqs2
+  - pip
+  - pip:
+    - -r requirements.txt
